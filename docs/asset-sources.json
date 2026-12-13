@@ -1,0 +1,370 @@
+{
+  "downloaded_on": "2026-12-13",
+  "images": [
+    {
+      "file": "assets/images/brand/henboak-logo.jpg",
+      "label": "Original HenBoak company logo",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_a695c01c8b98475b8078ce4a9cbdbb24~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_a695c01c8b98475b8078ce4a9cbdbb24~mv2.jpg/v1/fit/w_640,h_1600,q_85/henboak-logo.jpg",
+      "bytes": 36431
+    },
+    {
+      "file": "assets/images/hero/construction-site.jpg",
+      "label": "HenBoak construction site and equipment",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_ca1a06c8359b44edb8c223d65b76aed3~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_ca1a06c8359b44edb8c223d65b76aed3~mv2.jpg/v1/fit/w_1920,h_1600,q_85/construction-site.jpg",
+      "bytes": 377393
+    },
+    {
+      "file": "assets/images/team/henry-boakye-mensah.jpg",
+      "label": "Eng. Henry Boakye Mensah",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_61376a4362a948e094c2c2ebb319bbe4~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_61376a4362a948e094c2c2ebb319bbe4~mv2.jpg/v1/fit/w_640,h_1600,q_85/henry-boakye-mensah.jpg",
+      "bytes": 80317
+    },
+    {
+      "file": "assets/images/projects/tepa-audit-service.jpg",
+      "label": "TEPA Ghana Audit Service Project",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_5549cd57ea5e42afa19ea5bdbeb6b900~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_5549cd57ea5e42afa19ea5bdbeb6b900~mv2.jpg/v1/fit/w_1400,h_1600,q_85/tepa-audit-service.jpg",
+      "bytes": 125177
+    },
+    {
+      "file": "assets/images/projects/yaa-asantewaa-shs.jpg",
+      "label": "Yaa Asantewaa SHS Project",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_526b93c360054fa2b74ebaa7b7df53f0~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_526b93c360054fa2b74ebaa7b7df53f0~mv2.jpg/v1/fit/w_1400,h_1600,q_85/yaa-asantewaa-shs.jpg",
+      "bytes": 319183
+    },
+    {
+      "file": "assets/images/projects/omess-shs.jpg",
+      "label": "OMESS SHS Project",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_3a6c11517c1d48d280908157ce18d633~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_3a6c11517c1d48d280908157ce18d633~mv2.jpg/v1/fit/w_1400,h_1600,q_85/omess-shs.jpg",
+      "bytes": 113745
+    },
+    {
+      "file": "assets/images/projects/odomase-shs.jpg",
+      "label": "ODOMASE SHS Project",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_0c098699c08a409b9c70dcbd25cc9241~mv2.png",
+      "download_url": "https://static.wixstatic.com/media/41a553_0c098699c08a409b9c70dcbd25cc9241~mv2.png/v1/fit/w_1400,h_1600,q_85/odomase-shs.jpg",
+      "bytes": 685387
+    },
+    {
+      "file": "assets/images/projects/six-bedroom-residence.jpg",
+      "label": "Private Project - 6 Bedroom House",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_1149b0253b3a42949fd6fc75eeb04bb9~mv2.png",
+      "download_url": "https://static.wixstatic.com/media/41a553_1149b0253b3a42949fd6fc75eeb04bb9~mv2.png/v1/fit/w_1400,h_1600,q_85/six-bedroom-residence.jpg",
+      "bytes": 431996
+    },
+    {
+      "file": "assets/images/projects/techimantia-bechem-road.jpg",
+      "label": "Techimantia-Bechem Road Project",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_93d7330724aa4203bb83ff6be288e1cf~mv2.png",
+      "download_url": "https://static.wixstatic.com/media/41a553_93d7330724aa4203bb83ff6be288e1cf~mv2.png/v1/fit/w_1400,h_1600,q_85/techimantia-bechem-road.jpg",
+      "bytes": 444363
+    },
+    {
+      "file": "assets/images/projects/bibiani-audit-service.jpg",
+      "label": "BIBIANI Ghana Audit Service Project",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_e3eed7422b3441e7bee07787beb5f796~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_e3eed7422b3441e7bee07787beb5f796~mv2.jpg/v1/fit/w_1400,h_1600,q_85/bibiani-audit-service.jpg",
+      "bytes": 147790
+    },
+    {
+      "file": "assets/images/projects/omess-home-economics.jpg",
+      "label": "OMESS SHS - Home Economics Project",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_3a941c81c5ba4a8babe48c12f7fef60d~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_3a941c81c5ba4a8babe48c12f7fef60d~mv2.jpg/v1/fit/w_1400,h_1600,q_85/omess-home-economics.jpg",
+      "bytes": 85722
+    },
+    {
+      "file": "assets/images/projects/four-bedroom-residence.jpg",
+      "label": "Private Project - 4 Bedroom House, 1 Storey",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_c95c9c0a2c6447c2a78d865727a59e08~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_c95c9c0a2c6447c2a78d865727a59e08~mv2.jpg/v1/fit/w_1400,h_1600,q_85/four-bedroom-residence.jpg",
+      "bytes": 102289
+    },
+    {
+      "file": "assets/images/projects/five-bedroom-two-storey.jpg",
+      "label": "Private Project - 5 Bedroom House, 2 Storey",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_c24dcf807b8b4778acc876c71494ebd0~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_c24dcf807b8b4778acc876c71494ebd0~mv2.jpg/v1/fit/w_1400,h_1600,q_85/five-bedroom-two-storey.jpg",
+      "bytes": 178223
+    },
+    {
+      "file": "assets/images/projects/residential-substructure.jpg",
+      "label": "Private Project - 2 Storey, Substructure Subcontract",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_2bc16673ad1f40c5a3d0f1a6d39f1f1d~mv2.png",
+      "download_url": "https://static.wixstatic.com/media/41a553_2bc16673ad1f40c5a3d0f1a6d39f1f1d~mv2.png/v1/fit/w_1400,h_1600,q_85/residential-substructure.jpg",
+      "bytes": 701878
+    },
+    {
+      "file": "assets/images/projects/six-bedroom-one-storey.jpg",
+      "label": "Private Project - 6 Bedroom House, 1 Storey",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_76ea81a26e1b47029e35ef86764d89f4~mv2.png",
+      "download_url": "https://static.wixstatic.com/media/41a553_76ea81a26e1b47029e35ef86764d89f4~mv2.png/v1/fit/w_1400,h_1600,q_85/six-bedroom-one-storey.jpg",
+      "bytes": 505304
+    },
+    {
+      "file": "assets/images/projects/five-bedroom-one-storey.jpg",
+      "label": "Private Project - 5 Bedroom House, 1 Storey",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_818ecabbde494096b4b986f2d6f2b65e~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_818ecabbde494096b4b986f2d6f2b65e~mv2.jpg/v1/fit/w_1400,h_1600,q_85/five-bedroom-one-storey.jpg",
+      "bytes": 88008
+    },
+    {
+      "file": "assets/images/projects/cape-coast-hostel.jpg",
+      "label": "Private Project - CapeCoast Hostel",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_77780b07601546e0b46be3e0b3d8c54c~mv2.png",
+      "download_url": "https://static.wixstatic.com/media/41a553_77780b07601546e0b46be3e0b3d8c54c~mv2.png/v1/fit/w_1400,h_1600,q_85/cape-coast-hostel.jpg",
+      "bytes": 441432
+    },
+    {
+      "file": "assets/images/projects/private-residence.jpg",
+      "label": "Private residential project",
+      "source_page": "https://www.henboakengineering.com/projects",
+      "original_url": "https://static.wixstatic.com/media/41a553_4c3294f57a3b4505aa3a19975a3d05b1~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_4c3294f57a3b4505aa3a19975a3d05b1~mv2.jpg/v1/fit/w_1400,h_1600,q_85/private-residence.jpg",
+      "bytes": 345596
+    },
+    {
+      "file": "assets/images/partners/ghana-audit-service.jpg",
+      "label": "Ghana Audit Service",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_b0a9414c74584d48aafefd8800cf06e3~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_b0a9414c74584d48aafefd8800cf06e3~mv2.jpg/v1/fit/w_640,h_1600,q_85/ghana-audit-service.jpg",
+      "bytes": 69546
+    },
+    {
+      "file": "assets/images/partners/ludwig-nak.jpg",
+      "label": "Ludwig Nak GH Ltd",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_0b91e138d6a048bdb9d3d2ad22e3d79c~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_0b91e138d6a048bdb9d3d2ad22e3d79c~mv2.jpg/v1/fit/w_640,h_1600,q_85/ludwig-nak.jpg",
+      "bytes": 24139
+    },
+    {
+      "file": "assets/images/partners/amalgamated-group.jpg",
+      "label": "Amalgamated Group",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_a172dfd97c76408bb4667af7bdc5d6ac~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_a172dfd97c76408bb4667af7bdc5d6ac~mv2.jpg/v1/fit/w_640,h_1600,q_85/amalgamated-group.jpg",
+      "bytes": 38329
+    },
+    {
+      "file": "assets/images/partners/tmj-ghana.jpg",
+      "label": "TMJ Ghana Ltd",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_0ff077ba5d544aa3b3f1fe19fcc5ea57~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_0ff077ba5d544aa3b3f1fe19fcc5ea57~mv2.jpg/v1/fit/w_640,h_1600,q_85/tmj-ghana.jpg",
+      "bytes": 27731
+    },
+    {
+      "file": "assets/images/partners/damad-construction.jpg",
+      "label": "Damad Construction Company Ltd",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_9f1b26d658db46bbb9fc262ab6209848~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_9f1b26d658db46bbb9fc262ab6209848~mv2.jpg/v1/fit/w_640,h_1600,q_85/damad-construction.jpg",
+      "bytes": 22213
+    },
+    {
+      "file": "assets/images/hero/excavator-crew.jpg",
+      "label": "Site crew working beside an excavator",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_2bb2161c9ae44a8c8873878f50207494~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_2bb2161c9ae44a8c8873878f50207494~mv2.jpg/v1/fit/w_1600,h_1600,q_85/excavator-crew.jpg",
+      "bytes": 255652
+    },
+    {
+      "file": "assets/images/hero/completed-two-storey.jpg",
+      "label": "Completed two-storey building with green trim",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_533d7857d6de498a8b2fd000d406c7cf~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_533d7857d6de498a8b2fd000d406c7cf~mv2.jpg/v1/fit/w_1600,h_1600,q_85/completed-two-storey.jpg",
+      "bytes": 88931
+    },
+    {
+      "file": "assets/images/hero/foundation-works.jpg",
+      "label": "Foundation formwork and reinforcement",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_82dbb218b8c3467480b3c22cd7f14c55~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_82dbb218b8c3467480b3c22cd7f14c55~mv2.jpg/v1/fit/w_1600,h_1600,q_85/foundation-works.jpg",
+      "bytes": 409573
+    },
+    {
+      "file": "assets/images/site/engineers-on-site.jpg",
+      "label": "Engineers reviewing drawings on site",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_b0366f80152a4586b9ccbed76ef8c2ee~mv2.png",
+      "download_url": "https://static.wixstatic.com/media/41a553_b0366f80152a4586b9ccbed76ef8c2ee~mv2.png/v1/fit/w_1200,h_1600,q_85/engineers-on-site.jpg",
+      "bytes": 559030
+    },
+    {
+      "file": "assets/images/site/rebar-fixing.jpg",
+      "label": "Workers fixing reinforcement",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_2f795492f5e942efaa200d45936a70fc~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_2f795492f5e942efaa200d45936a70fc~mv2.jpg/v1/fit/w_1200,h_1600,q_85/rebar-fixing.jpg",
+      "bytes": 392632
+    },
+    {
+      "file": "assets/images/site/excavator-and-mixer.jpg",
+      "label": "Excavator and concrete mixer truck on site",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_3ab8765fec7d4556a4f2226992f8c0dc~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_3ab8765fec7d4556a4f2226992f8c0dc~mv2.jpg/v1/fit/w_1200,h_1600,q_85/excavator-and-mixer.jpg",
+      "bytes": 253531
+    },
+    {
+      "file": "assets/images/site/concrete-slab-pour.jpg",
+      "label": "Crew pouring a concrete slab",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_da41ef6ecf244d038f3c81ecbf327f05~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_da41ef6ecf244d038f3c81ecbf327f05~mv2.jpg/v1/fit/w_1200,h_1600,q_85/concrete-slab-pour.jpg",
+      "bytes": 294149
+    },
+    {
+      "file": "assets/images/site/retaining-wall-formwork.jpg",
+      "label": "Retaining wall formwork",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_1acb2eb1e3ae4e14b7e19d687ded2115~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_1acb2eb1e3ae4e14b7e19d687ded2115~mv2.jpg/v1/fit/w_1200,h_1600,q_85/retaining-wall-formwork.jpg",
+      "bytes": 376142
+    },
+    {
+      "file": "assets/images/site/trench-reinforcement.jpg",
+      "label": "Crew installing trench reinforcement",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_41698cf146a14117b6e29f87df182b4b~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_41698cf146a14117b6e29f87df182b4b~mv2.jpg/v1/fit/w_1200,h_1600,q_85/trench-reinforcement.jpg",
+      "bytes": 335869
+    },
+    {
+      "file": "assets/images/site/wall-formwork.jpg",
+      "label": "Concrete wall formwork",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_a43a81cdcae8451d9d943e1d7cf644f2~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_a43a81cdcae8451d9d943e1d7cf644f2~mv2.jpg/v1/fit/w_1200,h_1600,q_85/wall-formwork.jpg",
+      "bytes": 416544
+    },
+    {
+      "file": "assets/images/site/slab-finishing.jpg",
+      "label": "Workers finishing a concrete slab",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_b12f2358826941a984840118cbbcd18c~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_b12f2358826941a984840118cbbcd18c~mv2.jpg/v1/fit/w_1200,h_1600,q_85/slab-finishing.jpg",
+      "bytes": 404139
+    },
+    {
+      "file": "assets/images/site/completed-slab.jpg",
+      "label": "Completed concrete deck",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_40b3b3cb2ae945a7a84b199d562290a2~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_40b3b3cb2ae945a7a84b199d562290a2~mv2.jpg/v1/fit/w_1200,h_1600,q_85/completed-slab.jpg",
+      "bytes": 315270
+    },
+    {
+      "file": "assets/images/site/formwork-and-scaffold.jpg",
+      "label": "Formwork and scaffolding",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_5d82893baea447b9a21e2695e062806a~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_5d82893baea447b9a21e2695e062806a~mv2.jpg/v1/fit/w_1200,h_1600,q_85/formwork-and-scaffold.jpg",
+      "bytes": 305820
+    },
+    {
+      "file": "assets/images/site/bridge-formwork.jpg",
+      "label": "Deck formwork with safety rails",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_28367413dee441f39e36ed5f6128ae04~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_28367413dee441f39e36ed5f6128ae04~mv2.jpg/v1/fit/w_1200,h_1600,q_85/bridge-formwork.jpg",
+      "bytes": 423990
+    },
+    {
+      "file": "assets/images/site/reinforcement-cage.jpg",
+      "label": "Reinforcement being placed before a pour",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_cc1a437c2c7e42d992178a909c4144fa~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_cc1a437c2c7e42d992178a909c4144fa~mv2.jpg/v1/fit/w_1200,h_1600,q_85/reinforcement-cage.jpg",
+      "bytes": 295001
+    },
+    {
+      "file": "assets/images/site/finished-building-front.jpg",
+      "label": "Team in front of a finished two-storey building",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_d8381e368fea4fa5852d096e80e8cb7d~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_d8381e368fea4fa5852d096e80e8cb7d~mv2.jpg/v1/fit/w_1200,h_1600,q_85/finished-building-front.jpg",
+      "bytes": 250430
+    },
+    {
+      "file": "assets/images/site/finished-building-landscaped.jpg",
+      "label": "Finished building with landscaping",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_56e4c61e727e45678e91c764448cde24~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_56e4c61e727e45678e91c764448cde24~mv2.jpg/v1/fit/w_1200,h_1600,q_85/finished-building-landscaped.jpg",
+      "bytes": 216917
+    },
+    {
+      "file": "assets/images/site/finished-block-courtyard.jpg",
+      "label": "Finished classroom block and courtyard",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_e13df1cb3cea482d892efd326e9cae1b~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_e13df1cb3cea482d892efd326e9cae1b~mv2.jpg/v1/fit/w_1200,h_1600,q_85/finished-block-courtyard.jpg",
+      "bytes": 243324
+    },
+    {
+      "file": "assets/images/site/finished-block-walkway.jpg",
+      "label": "Finished block with covered walkway",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_f28a50e95a31415c99672d8d01d1018a~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_f28a50e95a31415c99672d8d01d1018a~mv2.jpg/v1/fit/w_1200,h_1600,q_85/finished-block-walkway.jpg",
+      "bytes": 205889
+    },
+    {
+      "file": "assets/images/site/green-trim-building.jpg",
+      "label": "Completed buildings beside the road",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_0ecc60e0e4114e36813d9644596f5185~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_0ecc60e0e4114e36813d9644596f5185~mv2.jpg/v1/fit/w_1200,h_1600,q_85/green-trim-building.jpg",
+      "bytes": 87205
+    },
+    {
+      "file": "assets/images/site/stair-detail.jpg",
+      "label": "External staircase detail",
+      "source_page": "https://www.henboakengineering.com/",
+      "original_url": "https://static.wixstatic.com/media/41a553_fa8d6fed8020438ba8ae925a1427209e~mv2.jpg",
+      "download_url": "https://static.wixstatic.com/media/41a553_fa8d6fed8020438ba8ae925a1427209e~mv2.jpg/v1/fit/w_1200,h_1600,q_85/stair-detail.jpg",
+      "bytes": 74686
+    }
+  ],
+  "fonts": [
+    {
+      "file": "assets/fonts/inter-latin.woff2",
+      "stylesheet": "https://fonts.googleapis.com/css2?family=Inter:wght@300..800&display=swap",
+      "source": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+    },
+    {
+      "file": "assets/fonts/archivo-latin.woff2",
+      "stylesheet": "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap",
+      "source": "https://fonts.gstatic.com/s/archivo/v25/k3kQo8UDI-1M0wlSfdnoLg.woff2"
+    }
+  ],
+  "notes": "Images are sourced from the existing HenBoak website for this client redesign. Confirm publication rights with the owner. Fonts are from Google Fonts under the SIL Open Font License; license files are in assets/fonts/."
+}
